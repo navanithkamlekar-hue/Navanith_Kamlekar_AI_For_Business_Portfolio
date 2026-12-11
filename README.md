@@ -1,2 +1,18 @@
-# Navanith_Kamlekar_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
+**Applied AI Solutions for Business and Technology**<br>
+**Navanith Kamlekar**<br>
+**Reflection section**<br>
+Throughout this course, I gained valuable knowledge and practical experience in Machine Learning and Artificial Intelligence. The seven projects helped me understand how different machine learning algorithms work and how they can be applied to solve real-world problems. I started by reviewing the fundamentals of machine learning and then explored classification techniques, Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing. Each project introduced new concepts and helped me build a stronger understanding of how machines learn from data, identify patterns, and make predictions. I also learned that selecting the right algorithm depends on the type of data, the problem being solved, and the expected results.
+One of the most important skills I developed was working with data throughout the machine learning process. I gained hands-on experience in data preprocessing, preparing datasets, training models, evaluating performance, and interpreting results using Python and Google Colab. I learned how different algorithms perform under different conditions and why techniques such as feature selection, dimensionality reduction, and hyperparameter tuning are important for improving model performance. Working with neural networks and natural language processing also helped me understand how artificial intelligence can be used to analyze text, recognize patterns, and support decision-making.
+Overall, these projects helped me connect classroom concepts with practical applications. They also improved my problem-solving, analytical thinking, and programming skills. I now have a better understanding of how machine learning solutions are developed, tested, and evaluated. This experience will be useful in my professional career, especially when working with data-driven applications and AI-based solutions. The knowledge and skills I developed throughout this course have increased my confidence in understanding machine learning technologies and prepared me to explore more advanced AI concepts in the future.
+**AI Statement** 
+Throughout this course, I used Generative Artificial Intelligence (AI) as a learning and technical assistance tool to support my understanding of machine learning concepts and project requirements. AI helped me understand complex topics such as classification algorithms, Support Vector Machines, Decision Trees, Dimensionality Reduction, Artificial Neural Networks, and Natural Language Processing. I used AI to clarify technical concepts, understand Python code, identify possible coding errors, and improve my understanding of model training and evaluation. It also helped me interpret experimental results and understand why different algorithms produced different outcomes. Additionally, AI assisted me in organizing explanations and presenting technical information in a clear and professional manner. I used Google Colab to execute the code, examine the outputs, and verify the results of my projects. AI served as a supporting resource throughout the learning process and helped me strengthen my technical knowledge, problem-solving abilities, and overall understanding of machine learning applications.
+**Projects completed in this course**:<br>
+Project 1 Chapter 1: Machine Learning Review<br>
+Project 2 Chapter 3: Classification<br>
+Project 3 Chapter 5: Support Vector Machines<br>
+Project 4 Chapter 6: Decision Trees<br>
+Project 5 Chapter 8: Dimensionality Reduction<br>
+Project 6 Chapter 10: Artificial Neural Networks<br>
+Project 7 Chapter 16: Natural Language Processing<br>
+**Link to the Project Notebooks**:<br> 
+[Link to Project on Google](https://drive.google.com/drive/folders/1bPwiQvOVxMdb1L84ZiChD4bAxz0QZeT9?usp=drive_link)
